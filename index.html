@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Deber Estudiantes</title>
+
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark">
+
+    <div class="container mt-5">
+        <h1 class="text-white text-center mb-4">Estado del Curso</h1>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card text-bg-success">
+                    <div class="card-body text-center">
+                        <h5>Aprobados</h5>
+                        <h2 id="aprobados">0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-bg-warning">
+                    <div class="card-body text-center">
+                        <h5>Supletorio</h5>
+                        <h2 id="supletorio">0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-bg-danger">
+                    <div class="card-body text-center">
+                        <h5>Reprobados</h5>
+                        <h2 id="reprobados">0</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-body text-center">
+                <p class="fs-5">
+                    Promedio del curso:
+                    <strong id="promedio">0</strong>
+                </p>
+                <p class="fs-4">
+                    Estado del curso:
+                    <span id="estado" class="badge bg-secondary">---</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/estudiantes.js"></script>
+</body>
+</html>
